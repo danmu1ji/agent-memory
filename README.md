@@ -9,7 +9,7 @@ searches them later, so the same mistake isn't made twice.
 ## Install
 
 ```bash
-npx skills add <owner>/agent-memory
+npx skills add danmu1ji/agent-memory
 ```
 
 Pick the agent(s) you use when prompted. The skill is installed into that agent's
